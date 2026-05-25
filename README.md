@@ -1,7 +1,7 @@
 # DualFashion
 This is the implementation of DualFashion.
 
-Dual-Diffusional Generative Fashion Recommendation (Accepted by SIGIR 2026)
+[Dual-Diffusional Generative Fashion Recommendation (Accepted by SIGIR 2026)](https://arxiv.org/abs/2605.17357v1)
 
 1. **Stage 1**: joint fashion image/text training with structured attribute captions.
 2. **Stage 2**: outfit-conditioned recommendation with user preference and incomplete-outfit context.
